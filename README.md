@@ -1,56 +1,69 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# IT 313 - Styling and Layout in React Native
 
-## Get started
+**Student:** Eric John Elcamel  
+**Section:** IT3R2  
+**Project:** Course Catalog Mobile Application
 
-1. Install dependencies
+## Project Description
+
+This project is a React Native mobile application that displays a catalog of IT courses. It demonstrates styling, layout, Flexbox, responsive design, and platform-specific styling.
+
+## Features
+
+- Displays five IT courses.
+- Uses reusable CourseCard and CourseCatalog components.
+- Uses ScrollView to display and scroll through courses.
+- Uses Flexbox for arranging course information.
+- Uses StyleSheet.create() to organize styles.
+- Uses useWindowDimensions() for responsive layouts.
+- Uses Platform.select() for Android and iOS shadows.
+
+## Components
+
+### CourseCard.tsx
+
+Displays an individual course, including its course code, title, units, schedule, and tags.
+
+### CourseCatalog.tsx
+
+Stores and displays the list of courses. It uses ScrollView and calculates the card width based on the device screen width.
+
+### index.tsx
+
+Displays the CourseCatalog component as the application's home screen.
+
+## Technologies Used
+
+- React Native
+- Expo
+- TypeScript
+- JavaScript
+- Flexbox
+
+## How to Run the Project
+
+1. Install Node.js.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+5. Start the Expo development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+6. Scan the QR code using Expo Go to open the application.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Responsive Design
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+The application uses useWindowDimensions() to detect screen width changes. The course cards use 92% of the available screen width.
 
-## Get a fresh project
+## Platform-Specific Styling
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Platform.select() applies iOS shadow properties and Android elevation to the course cards.

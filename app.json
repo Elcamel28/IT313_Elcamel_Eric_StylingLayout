@@ -3,7 +3,7 @@
     "name": "IT313_Elcamel_Eric_StylingLayout",
     "slug": "IT313_Elcamel_Eric_StylingLayout",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "it313elcamelericstylinglayout",
     "userInterfaceStyle": "automatic",
